@@ -1,3 +1,5 @@
+## [2.2.30](https://github.com/untemps/user-permissions-utils/compare/v2.2.29...v2.2.30) (2026-12-27)
+
 ## [2.2.29](https://github.com/untemps/user-permissions-utils/compare/v2.2.28...v2.2.29) (2026-12-19)
 
 ## [2.2.28](https://github.com/untemps/user-permissions-utils/compare/v2.2.27...v2.2.28) (2026-12-05)
